@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "FAB Library Manager",
+  "version": "0.9.1",
+  "description": "Analisa produtos gratuitos da Fab, organiza fila e biblioteca, e realiza aquisições automáticas apenas de ofertas verificadas a preço zero, conciliando paradas e confirmando a propriedade na conta.",
+  "host_permissions": [
+    "https://www.fab.com/*",
+    "https://fab.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.fab.com/*",
+        "https://fab.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": false,
+      "world": "ISOLATED"
+    }
+  ]
+}
